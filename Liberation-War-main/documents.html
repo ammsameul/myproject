@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documents - Bangladesh Liberation War Archive</title>
+    <!-- Bootstrap 5 CSS -->
+    <link rel="stylesheet" href="asset/css/bootstrap.min.css">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <!-- custom css -->
+     <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="navbar navbar-expand-lg sticky-top">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <i class="bi bi-archive me-2"></i>Liberation Archive
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="documents.html">Documents</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="interviews.html">Interviews</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="gallery.html">Photographs</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container text-center">
+            <h1 class="display-4 fw-bold mb-3">Historical Documents of the Liberation War</h1>
+            <p class="lead mx-auto" style="max-width: 700px;">
+                Official declarations, treaties, correspondence, and records that document the struggle for Bangladesh's independence
+            </p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="py-5">
+        <div class="container">
+            <h2 class="text-center page-title">Document Collection</h2>
+
+            <!-- Stats Section -->
+            <section class="stats-section p-4 mb-5">
+                <div class="row text-center">
+                    <div class="col-md-3 mb-3 mb-md-0">
+                        <div class="stat-number">1,247</div>
+                        <div class="stat-label">Documents</div>
+                    </div>
+                    <div class="col-md-3 mb-3 mb-md-0">
+                        <div class="stat-number">86</div>
+                        <div class="stat-label">Treaties & Agreements</div>
+                    </div>
+                    <div class="col-md-3 mb-3 mb-md-0">
+                        <div class="stat-number">324</div>
+                        <div class="stat-label">Official Declarations</div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="stat-number">42</div>
+                        <div class="stat-label">International Correspondence</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Filter Section -->
+            <section class="filter-section p-4 mb-5">
+                <h3 class="filter-title mb-3"><i class="bi bi-funnel me-2"></i>Filter Documents</h3>
+                <div class="row g-3">
+                    <div class="col-md-3">
+                        <label for="document-type" class="form-label fw-semibold">Document Type</label>
+                        <select class="form-select" id="document-type">
+                            <option value="all">All Types</option>
+                            <option value="declaration">Declaration</option>
+                            <option value="treaty">Treaty & Agreement</option>
+                            <option value="correspondence">Official Correspondence</option>
+                            <option value="report">Military Report</option>
+                            <option value="speech">Political Speech</option>
+                            <option value="memorandum">Memorandum</option>
+                        </select>
+                    </div>
+                    <div class="col-md-3">
+                        <label for="year" class="form-label fw-semibold">Year</label>
+                        <select class="form-select" id="year">
+                            <option value="all">All Years</option>
+                            <option value="1971">1971</option>
+                            <option value="1970">1970</option>
+                            <option value="1972">1972</option>
+                            <option value="1969">1969</option>
+                            <option value="1973">1973</option>
+                        </select>
+                    </div>
+                    <div class="col-md-3">
+                        <label for="language" class="form-label fw-semibold">Language</label>
+                        <select class="form-select" id="language">
+                            <option value="all">All Languages</option>
+                            <option value="bengali">Bengali</option>
+                            <option value="english">English</option>
+                            <option value="urdu">Urdu</option>
+                        </select>
+                    </div>
+                    <div class="col-md-3">
+                        <label for="search" class="form-label fw-semibold">Search Documents</label>
+                        <input type="text" class="form-control" id="search" placeholder="Search by title, author, or keywords...">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Featured Document -->
+            <section class="featured-document mb-5">
+                <div class="row g-0">
+                    <div class="col-lg-8">
+                        <div class="p-4 p-md-5 h-100">
+                            <span class="featured-badge badge mb-3">Featured Document</span>
+                            <h3 class="featured-title mb-2">The Declaration of Independence</h3>
+                            <p class="featured-type mb-3">Official Declaration • March 26, 1971</p>
+                            <p class="mb-4">
+                                This historic document proclaiming the independence of Bangladesh was read by Major Ziaur Rahman on behalf of Sheikh Mujibur Rahman. 
+                                It marked the formal beginning of the Liberation War and established the provisional government of Bangladesh.
+                            </p>
+                            <div class="document-preview p-3 mb-4">
+                                <p class="fst-italic">
+                                    "I, Major Ziaur Rahman, on behalf of our great national leader and the supreme commander of Bangladesh, Sheikh Mujibur Rahman, 
+                                    do hereby declare the independence of Bangladesh. I call upon all Bengalis to rise against the attack by the West Pakistani Army. 
+                                    We shall fight to the last to free our motherland. Victory is, by the Grace of Allah, ours. Joy Bangla."
+                                </p>
+                            </div>
+                            <div class="d-flex flex-wrap gap-2">
+                                <button class="btn btn-primary-custom" data-bs-toggle="modal" data-bs-target="#documentModal">
+                                    <i class="bi bi-file-text me-2"></i>View Full Document
+                                </button>
+                                <button class="btn btn-secondary-custom">
+                                    <i class="bi bi-download me-2"></i>Download PDF
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="h-100 bg-light p-4 d-flex flex-column justify-content-center">
+                            <h5 class="mb-3">Document Details</h5>
+                            <ul class="list-unstyled">
+                                <li class="mb-2"><strong>Date:</strong> March 26, 1971</li>
+                                <li class="mb-2"><strong>Author:</strong> Sheikh Mujibur Rahman</li>
+                                <li class="mb-2"><strong>Proclaimed by:</strong> Major Ziaur Rahman</li>
+                                <li class="mb-2"><strong>Language:</strong> Bengali & English</li>
+                                <li class="mb-2"><strong>Source:</strong> Bangladesh Government Archives</li>
+                                <li class="mb-2"><strong>Pages:</strong> 3</li>
+                                <li><strong>Reference ID:</strong> BD-DOC-1971-001</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Document Grid -->
+            <section class="mb-5">
+                <div class="row g-4">
+                    <!-- Document 1 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card document-card h-100">
+                            <div class="card-body text-center p-4">
+                                <div class="document-icon">
+                                    <i class="bi bi-file-earmark-text"></i>
+                                </div>
+                                <h5 class="card-title document-title">The Six Point Movement</h5>
+                                <p class="card-text document-type">Political Manifesto</p>
+                                <p class="card-text document-date"><small class="text-muted">February 5, 1966</small></p>
+                                <p class="card-text">
+                                    The Six Point Demand was a Bengali nationalist movement that called for greater autonomy for East Pakistan.
+                                </p>
+                                <div class="mt-auto">
+                                    <div class="d-flex justify-content-between">
+                                        <button class="btn btn-primary-custom btn-sm"><i class="bi bi-eye me-1"></i>View</button>
+                                        <button class="btn btn-secondary-custom btn-sm"><i class="bi bi-download me-1"></i>PDF</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Document 2 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card document-card h-100">
+                            <div class="card-body text-center p-4">
+                                <div class="document-icon">
+                                    <i class="bi bi-file-earmark-medical"></i>
+                                </div>
+                                <h5 class="card-title document-title">The Instrument of Surrender</h5>
+                                <p class="card-text document-type">Military Agreement</p>
+                                <p class="card-text document-date"><small class="text-muted">December 16, 1971</small></p>
+                                <p class="card-text">
+                                    The Pakistani Instrument of Surrender was signed at Ramna Race Course in Dhaka, marking the end of the Bangladesh Liberation War.
+                                </p>
+                                <div class="mt-auto">
+                                    <div class="d-flex justify-content-between">
+                                        <button class="btn btn-primary-custom btn-sm"><i class="bi bi-eye me-1"></i>View</button>
+                                        <button class="btn btn-secondary-custom btn-sm"><i class="bi bi-download me-1"></i>PDF</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Document 3 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card document-card h-100">
+                            <div class="card-body text-center p-4">
+                                <div class="document-icon">
+                                    <i class="bi bi-file-earmark-richtext"></i>
+                                </div>
+                                <h5 class="card-title document-title">Constitution of Bangladesh</h5>
+                                <p class="card-text document-type">Constitutional Document</p>
+                                <p class="card-text document-date"><small class="text-muted">November 4, 1972</small></p>
+                                <p class="card-text">
+                                    The Constitution of Bangladesh was adopted by the Constituent Assembly and came into effect on December 16, 1972.
+                                </p>
+                                <div class="mt-auto">
+                                    <div class="d-flex justify-content-between">
+                                        <button class="btn btn-primary-custom btn-sm"><i class="bi bi-eye me-1"></i>View</button>
+                                        <button class="btn btn-secondary-custom btn-sm"><i class="bi bi-download me-1"></i>PDF</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Document 4 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card document-card h-100">
+                            <div class="card-body text-center p-4">
+                                <div class="document-icon">
+                                    <i class="bi bi-file-earmark-check"></i>
+                                </div>
+                                <h5 class="card-title document-title">The Tripartite Agreement</h5>
+                                <p class="card-text document-type">International Treaty</p>
+                                <p class="card-text document-date"><small class="text-muted">April 9, 1974</small></p>
+                                <p class="card-text">
+                                    Agreement between Bangladesh, India, and Pakistan regarding the repatriation of prisoners of war and civilian internees.
+                                </p>
+                                <div class="mt-auto">
+                                    <div class="d-flex justify-content-between">
+                                        <button class="btn btn-primary-custom btn-sm"><i class="bi bi-eye me-1"></i>View</button>
+                                        <button class="btn btn-secondary-custom btn-sm"><i class="bi bi-download me-1"></i>PDF</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Document 5 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card document-card h-100">
+                            <div class="card-body text-center p-4">
+                                <div class="document-icon">
+                                    <i class="bi bi-file-earmark-break"></i>
+                                </div>
+                                <h5 class="card-title document-title">Operation Searchlight</h5>
+                                <p class="card-text document-type">Military Order</p>
+                                <p class="card-text document-date"><small class="text-muted">March 25, 1971</small></p>
+                                <p class="card-text">
+                                    The planned military operation carried out by the Pakistan Army to curb the Bengali nationalist movement in East Pakistan.
+                                </p>
+                                <div class="mt-auto">
+                                    <div class="d-flex justify-content-between">
+                                        <button class="btn btn-primary-custom btn-sm"><i class="bi bi-eye me-1"></i>View</button>
+                                        <button class="btn btn-secondary-custom btn-sm"><i class="bi bi-download me-1"></i>PDF</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Document 6 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card document-card h-100">
+                            <div class="card-body text-center p-4">
+                                <div class="document-icon">
+                                    <i class="bi bi-file-earmark-plus"></i>
+                                </div>
+                                <h5 class="card-title document-title">The Mujibnagar Government</h5>
+                                <p class="card-text document-type">Government Proclamation</p>
+                                <p class="card-text document-date"><small class="text-muted">April 10, 1971</small></p>
+                                <p class="card-text">
+                                    The proclamation of independence and establishment of the provisional government of Bangladesh in exile.
+                                </p>
+                                <div class="mt-auto">
+                                    <div class="d-flex justify-content-between">
+                                        <button class="btn btn-primary-custom btn-sm"><i class="bi bi-eye me-1"></i>View</button>
+                                        <button class="btn btn-secondary-custom btn-sm"><i class="bi bi-download me-1"></i>PDF</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Pagination -->
+            <nav aria-label="Document pagination">
+                <ul class="pagination justify-content-center">
+                    <li class="page-item disabled">
+                        <a class="page-link" href="#" tabindex="-1" aria-disabled="true">
+                            <i class="bi bi-chevron-left"></i>
+                        </a>
+                    </li>
+                    <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                    <li class="page-item"><a class="page-link" href="#">2</a></li>
+                    <li class="page-item"><a class="page-link" href="#">3</a></li>
+                    <li class="page-item"><a class="page-link" href="#">4</a></li>
+                    <li class="page-item">
+                        <a class="page-link" href="#">
+                            <i class="bi bi-chevron-right"></i>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </main>
+
+    <!-- Document Modal -->
+    <div class="modal fade" id="documentModal" tabindex="-1" aria-labelledby="documentModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-xl">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="documentModalLabel">The Declaration of Independence</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-8">
+                            <div class="document-preview p-4 mb-4">
+                                <h4 class="text-center mb-4">Declaration of Independence</h4>
+                                <p class="mb-3">
+                                    Today Bangladesh is a sovereign and independent country. On Thursday night, West Pakistani armed forces suddenly attacked the police barracks at Razarbagh and the EPR headquarters at Pilkhana in Dhaka. Many innocent and unarmed have been killed in Dhaka city and other places of Bangladesh. Violent clashes between E.P.R. and Police on the one hand and the armed forces of Pakistan on the other, are going on. The Bengalis are fighting the enemy with great courage for an independent Bangladesh. May Allah aid us in our fight for freedom. Joy Bangla.
+                                </p>
+                                <p class="mb-3">
+                                    I, Major Ziaur Rahman, on behalf of our great national leader and the supreme commander of Bangladesh, Sheikh Mujibur Rahman, do hereby declare the independence of Bangladesh. I call upon all Bengalis to rise against the attack by the West Pakistani Army. We shall fight to the last to free our motherland. Victory is, by the Grace of Allah, ours. Joy Bangla.
+                                </p>
+                                <div class="text-end mt-4">
+                                    <p><strong>Sheikh Mujibur Rahman</strong><br>Supreme Commander</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <h6>Document Information</h6>
+                            <ul class="list-unstyled">
+                                <li class="mb-2"><strong>Date:</strong> March 26, 1971</li>
+                                <li class="mb-2"><strong>Author:</strong> Sheikh Mujibur Rahman</li>
+                                <li class="mb-2"><strong>Proclaimed by:</strong> Major Ziaur Rahman</li>
+                                <li class="mb-2"><strong>Language:</strong> Bengali & English</li>
+                                <li class="mb-2"><strong>Source:</strong> Bangladesh Government Archives</li>
+                                <li class="mb-2"><strong>Pages:</strong> 3</li>
+                                <li><strong>Reference ID:</strong> BD-DOC-1971-001</li>
+                            </ul>
+                            <div class="mt-4">
+                                <button class="btn btn-primary-custom w-100 mb-2">
+                                    <i class="bi bi-download me-2"></i>Download PDF
+                                </button>
+                                <button class="btn btn-secondary-custom w-100">
+                                    <i class="bi bi-printer me-2"></i>Print Document
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 footer-section">
+                    <h3 class="mb-3">About the Archive</h3>
+                    <p>
+                        The Bangladesh Liberation War Archive is dedicated to preserving the history and memories of the Liberation War 
+                        through documents, photographs, and firsthand accounts.
+                    </p>
+                </div>
+                <div class="col-lg-4 footer-section">
+                    <h3 class="mb-3">Quick Links</h3>
+                    <ul class="list-unstyled footer-links">
+                        <li class="mb-2"><a href="index.html" class="text-white text-decoration-none">Home</a></li>
+                        <li class="mb-2"><a href="documents.html" class="text-white text-decoration-none">Historical Documents</a></li>
+                        <li class="mb-2"><a href="interviews.html" class="text-white text-decoration-none">Oral Histories</a></li>
+                        <li class="mb-2"><a href="gallery.html" class="text-white text-decoration-none">Photograph Gallery</a></li>
+                        <li class="mb-2"><a href="contact.html" class="text-white text-decoration-none">Contribute Materials</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 footer-section">
+                    <h3 class="mb-3">Contact Us</h3>
+                    <ul class="list-unstyled footer-links">
+                        <li class="mb-2"><i class="bi bi-geo-alt me-2"></i>Liberation War Museum, Dhaka</li>
+                        <li class="mb-2"><i class="bi bi-telephone me-2"></i>+880 1234 567890</li>
+                        <li class="mb-2"><i class="bi bi-envelope me-2"></i>info@liberationarchive.org</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="text-center copyright pt-4 mt-4">
+                <p>&copy; 2023 Bangladesh Liberation War Archive. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="asset/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        // Filter functionality
+        document.getElementById('search').addEventListener('input', function() {
+            const searchTerm = this.value.toLowerCase();
+            const documentCards = document.querySelectorAll('.document-card');
+            
+            documentCards.forEach(card => {
+                const title = card.querySelector('.card-title').textContent.toLowerCase();
+                const type = card.querySelector('.document-type').textContent.toLowerCase();
+                const summary = card.querySelector('.card-text:not(.document-type):not(.document-date)').textContent.toLowerCase();
+                
+                if (title.includes(searchTerm) || type.includes(searchTerm) || summary.includes(searchTerm)) {
+                    card.parentElement.style.display = 'block';
+                } else {
+                    card.parentElement.style.display = 'none';
+                }
+            });
+        });
+
+        // Document type filter
+        document.getElementById('document-type').addEventListener('change', function() {
+            const selectedType = this.value;
+            // In a real implementation, this would filter the documents by type
+            console.log('Filtering by document type:', selectedType);
+        });
+
+        // Year filter
+        document.getElementById('year').addEventListener('change', function() {
+            const selectedYear = this.value;
+            // In a real implementation, this would filter the documents by year
+            console.log('Filtering by year:', selectedYear);
+        });
+
+        // Language filter
+        document.getElementById('language').addEventListener('change', function() {
+            const selectedLanguage = this.value;
+            // In a real implementation, this would filter the documents by language
+            console.log('Filtering by language:', selectedLanguage);
+        });
+
+        // View button functionality
+        document.querySelectorAll('.btn-primary-custom').forEach(button => {
+            if (!button.getAttribute('data-bs-toggle')) {
+                button.addEventListener('click', function() {
+                    // In a real implementation, this would open the document viewer
+                    alert('This would open the document viewer in a real implementation');
+                });
+            }
+        });
+
+        // Download button functionality
+        document.querySelectorAll('.btn-secondary-custom').forEach(button => {
+            button.addEventListener('click', function() {
+                // In a real implementation, this would download the document
+                alert('This would download the document in a real implementation');
+            });
+        });
+    </script>
+</body>
+</html>

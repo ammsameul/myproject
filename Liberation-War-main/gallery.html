@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photographs - Bangladesh Liberation War Archive</title>
+    <!-- Bootstrap 5 CSS -->
+    <link rel="stylesheet" href="asset/css/bootstrap.min.css">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <!-- custom css -->
+     <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="navbar navbar-expand-lg sticky-top">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <i class="bi bi-archive me-2"></i>Liberation Archive
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="documents.html">Documents</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="interviews.html">Interviews</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="gallery.html">Photographs</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container text-center">
+            <h1 class="display-4 fw-bold mb-3">Photographs of the Liberation War</h1>
+            <p class="lead mx-auto" style="max-width: 700px;">
+                Visual history capturing key moments, places, and people from the struggle for Bangladesh's independence
+            </p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="py-5">
+        <div class="container">
+            <h2 class="text-center page-title">Photograph Collection</h2>
+
+            <!-- Stats Section -->
+            <section class="stats-section p-4 mb-5">
+                <div class="row text-center">
+                    <div class="col-md-3 mb-3 mb-md-0">
+                        <div class="stat-number">3,562</div>
+                        <div class="stat-label">Photographs</div>
+                    </div>
+                    <div class="col-md-3 mb-3 mb-md-0">
+                        <div class="stat-number">127</div>
+                        <div class="stat-label">Photographers</div>
+                    </div>
+                    <div class="col-md-3 mb-3 mb-md-0">
+                        <div class="stat-number">42</div>
+                        <div class="stat-label">Key Events Documented</div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="stat-number">86</div>
+                        <div class="stat-label">Locations</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Filter Section -->
+            <section class="filter-section p-4 mb-5">
+                <div class="row align-items-center">
+                    <div class="col-md-8">
+                        <h3 class="filter-title mb-3"><i class="bi bi-funnel me-2"></i>Filter Photographs</h3>
+                        <div class="row g-3">
+                            <div class="col-md-4">
+                                <label for="category" class="form-label fw-semibold">Category</label>
+                                <select class="form-select" id="category">
+                                    <option value="all">All Categories</option>
+                                    <option value="battle">Battles & Operations</option>
+                                    <option value="refugees">Refugees & Displacement</option>
+                                    <option value="leaders">Political Leaders</option>
+                                    <option value="freedom-fighters">Freedom Fighters</option>
+                                    <option value="civilians">Civilian Life</option>
+                                    <option value="international">International Support</option>
+                                    <option value="aftermath">Post-War & Victory</option>
+                                </select>
+                            </div>
+                            <div class="col-md-4">
+                                <label for="year" class="form-label fw-semibold">Year</label>
+                                <select class="form-select" id="year">
+                                    <option value="all">All Years</option>
+                                    <option value="1971">1971</option>
+                                    <option value="1970">1970</option>
+                                    <option value="1972">1972</option>
+                                </select>
+                            </div>
+                            <div class="col-md-4">
+                                <label for="location" class="form-label fw-semibold">Location</label>
+                                <select class="form-select" id="location">
+                                    <option value="all">All Locations</option>
+                                    <option value="dhaka">Dhaka</option>
+                                    <option value="chittagong">Chittagong</option>
+                                    <option value="sylhet">Sylhet</option>
+                                    <option value="khulna">Khulna</option>
+                                    <option value="rajshahi">Rajshahi</option>
+                                    <option value="india">India</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <label for="search" class="form-label fw-semibold">Search Photographs</label>
+                        <input type="text" class="form-control" id="search" placeholder="Search by title, photographer, or keywords...">
+                    </div>
+                </div>
+            </section>
+
+            <!-- View Options -->
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <div class="view-options btn-group" role="group">
+                    <button type="button" class="btn btn-outline-secondary active" id="gridView">
+                        <i class="bi bi-grid-3x3-gap"></i> Grid View
+                    </button>
+                    <button type="button" class="btn btn-outline-secondary" id="listView">
+                        <i class="bi bi-list-ul"></i> List View
+                    </button>
+                </div>
+                <div class="sort-options">
+                    <select class="form-select" id="sortBy">
+                        <option value="newest">Newest First</option>
+                        <option value="oldest">Oldest First</option>
+                        <option value="title">Title A-Z</option>
+                        <option value="photographer">Photographer</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Featured Photo -->
+            <section class="featured-photo mb-5">
+                <div class="row g-0">
+                    <div class="col-lg-8">
+                        <div class="featured-image">
+                            <img src="image/Victory Day Celebration.jpg" 
+                                 alt="Featured Photograph" class="img-fluid w-100" style="max-height: 500px; object-fit: cover;">
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="p-4 h-100 d-flex flex-column justify-content-center">
+                            <span class="featured-badge badge mb-3">Featured Photograph</span>
+                            <h3 class="featured-title mb-2">Victory Day Celebration</h3>
+                            <p class="text-muted mb-3">December 16, 1971 • Dhaka Race Course</p>
+                            <p class="mb-4">
+                                This iconic photograph captures the jubilant celebration at Dhaka Race Course (now Suhrawardy Udyan) 
+                                following the surrender of Pakistani forces, marking the victory and birth of Bangladesh as an independent nation.
+                            </p>
+                            <div class="mb-4">
+                                <h6>Photograph Details</h6>
+                                <ul class="list-unstyled">
+                                    <li class="mb-1"><strong>Photographer:</strong> Rashid Talukder</li>
+                                    <li class="mb-1"><strong>Date:</strong> December 16, 1971</li>
+                                    <li class="mb-1"><strong>Location:</strong> Dhaka Race Course</li>
+                                    <li class="mb-1"><strong>Category:</strong> Victory & Celebration</li>
+                                    <li><strong>Source:</strong> Bangladesh Photographic Society</li>
+                                </ul>
+                            </div>
+                            <div class="d-flex flex-wrap gap-2">
+                                <button class="btn btn-primary-custom" data-bs-toggle="modal" data-bs-target="#photoModal">
+                                    <i class="bi bi-zoom-in me-2"></i> View Full Size
+                                </button>
+                                <button class="btn btn-secondary-custom">
+                                    <i class="bi bi-download me-2"></i> Download
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Photo Gallery -->
+            <section class="mb-5" id="galleryGrid">
+                <div class="row">
+                    <!-- Photo 1 -->
+                    <div class="col-xl-3 col-lg-4 col-md-6">
+                        <div class="gallery-item">
+                            <img src="image/Freedom Fighters Training.jpeg" 
+                                 class="gallery-image" alt="Freedom Fighters Training" data-bs-toggle="modal" data-bs-target="#photoModal">
+                            <div class="gallery-overlay">
+                                <h5 class="gallery-title">Freedom Fighters Training</h5>
+                                <p class="gallery-date">July 1971 • Agartala, India</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Photo 2 -->
+                    <div class="col-xl-3 col-lg-4 col-md-6">
+                        <div class="gallery-item">
+                            <img src="image/Refugee Camp.jpeg" 
+                                 class="gallery-image" alt="Refugee Camp" data-bs-toggle="modal" data-bs-target="#photoModal">
+                            <div class="gallery-overlay">
+                                <h5 class="gallery-title">Refugee Camp in India</h5>
+                                <p class="gallery-date">August 1971 • West Bengal</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Photo 3 -->
+                    <div class="col-xl-3 col-lg-4 col-md-6">
+                        <div class="gallery-item">
+                            <img src="image/Sheikh Mujibur Rahman.jpeg" 
+                                 class="gallery-image" alt="Sheikh Mujibur Rahman" data-bs-toggle="modal" data-bs-target="#photoModal">
+                            <div class="gallery-overlay">
+                                <h5 class="gallery-title">Sheikh Mujibur Rahman</h5>
+                                <p class="gallery-date">March 7, 1971 • Dhaka</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Photo 4 -->
+                    <div class="col-xl-3 col-lg-4 col-md-6">
+                        <div class="gallery-item">
+                            <img src="image/War Destruction.jpeg" 
+                                 class="gallery-image" alt="War Destruction" data-bs-toggle="modal" data-bs-target="#photoModal">
+                            <div class="gallery-overlay">
+                                <h5 class="gallery-title">Destruction in Dhaka</h5>
+                                <p class="gallery-date">December 1971 • Dhaka</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Photo 5 -->
+                    <div class="col-xl-3 col-lg-4 col-md-6">
+                        <div class="gallery-item">
+                            <img src="image/Interview with Journalist.jpeg" 
+                                 class="gallery-image" alt="International Media" data-bs-toggle="modal" data-bs-target="#photoModal">
+                            <div class="gallery-overlay">
+                                <h5 class="gallery-title">International Media Coverage</h5>
+                                <p class="gallery-date">October 1971 • Border Area</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Photo 6 -->
+                    <div class="col-xl-3 col-lg-4 col-md-6">
+                        <div class="gallery-item">
+                            <img src="image/guerrilla.jpeg" 
+                                 class="gallery-image" alt="Guerrilla Operations" data-bs-toggle="modal" data-bs-target="#photoModal">
+                            <div class="gallery-overlay">
+                                <h5 class="gallery-title">Guerrilla Operations</h5>
+                                <p class="gallery-date">September 1971 • Rural Bangladesh</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Photo 7 -->
+                    <div class="col-xl-3 col-lg-4 col-md-6">
+                        <div class="gallery-item">
+                            <img src="image/Cultural Resistance.jpeg" 
+                                 class="gallery-image" alt="Cultural Resistance" data-bs-toggle="modal" data-bs-target="#photoModal">
+                            <div class="gallery-overlay">
+                                <h5 class="gallery-title">Cultural Resistance</h5>
+                                <p class="gallery-date">April 1971 • Kolkata</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Photo 8 -->
+                    <div class="col-xl-3 col-lg-4 col-md-6">
+                        <div class="gallery-item">
+                            <img src="image/Surrender Ceremony.jpeg" 
+                                 class="gallery-image" alt="Surrender Ceremony" data-bs-toggle="modal" data-bs-target="#photoModal">
+                            <div class="gallery-overlay">
+                                <h5 class="gallery-title">Surrender Ceremony</h5>
+                                <p class="gallery-date">December 16, 1971 • Dhaka</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- List View (Hidden by Default) -->
+            <section class="mb-5 d-none" id="galleryList">
+                <div class="row">
+                    <!-- List Item 1 -->
+                    <div class="col-12 mb-3">
+                        <div class="card">
+                            <div class="row g-0">
+                                <div class="col-md-3">
+                                    <img src="https://images.unsplash.com/photo-1589652717406-1c69efaf1c24?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                         class="img-fluid rounded-start" alt="Freedom Fighters Training" style="height: 200px; object-fit: cover;">
+                                </div>
+                                <div class="col-md-9">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Freedom Fighters Training</h5>
+                                        <p class="card-text">Mukti Bahini recruits undergoing military training in camps along the India-Bangladesh border during the Liberation War.</p>
+                                        <p class="card-text"><small class="text-muted">July 1971 • Agartala, India • Photographer: Naib Uddin Ahmed</small></p>
+                                        <button class="btn btn-primary-custom btn-sm" data-bs-toggle="modal" data-bs-target="#photoModal">
+                                            <i class="bi bi-zoom-in me-1"></i> View
+                                        </button>
+                                        <button class="btn btn-secondary-custom btn-sm">
+                                            <i class="bi bi-download me-1"></i> Download
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- List Item 2 -->
+                    <div class="col-12 mb-3">
+                        <div class="card">
+                            <div class="row g-0">
+                                <div class="col-md-3">
+                                    <img src="https://images.unsplash.com/photo-1589561454226-796a8e9e8e5a?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                         class="img-fluid rounded-start" alt="Refugee Camp" style="height: 200px; object-fit: cover;">
+                                </div>
+                                <div class="col-md-9">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Refugee Camp in India</h5>
+                                        <p class="card-text">Bangladeshi refugees at a camp in West Bengal, India, after fleeing violence during the Liberation War.</p>
+                                        <p class="card-text"><small class="text-muted">August 1971 • West Bengal, India • Photographer: Dilip Banerjee</small></p>
+                                        <button class="btn btn-primary-custom btn-sm" data-bs-toggle="modal" data-bs-target="#photoModal">
+                                            <i class="bi bi-zoom-in me-1"></i> View
+                                        </button>
+                                        <button class="btn btn-secondary-custom btn-sm">
+                                            <i class="bi bi-download me-1"></i> Download
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Pagination -->
+            <nav aria-label="Photo gallery pagination">
+                <ul class="pagination justify-content-center">
+                    <li class="page-item disabled">
+                        <a class="page-link" href="#" tabindex="-1" aria-disabled="true">
+                            <i class="bi bi-chevron-left"></i>
+                        </a>
+                    </li>
+                    <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                    <li class="page-item"><a class="page-link" href="#">2</a></li>
+                    <li class="page-item"><a class="page-link" href="#">3</a></li>
+                    <li class="page-item"><a class="page-link" href="#">4</a></li>
+                    <li class="page-item">
+                        <a class="page-link" href="#">
+                            <i class="bi bi-chevron-right"></i>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </main>
+
+    <!-- Photo Modal -->
+    <div class="modal fade" id="photoModal" tabindex="-1" aria-labelledby="photoModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-xl">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="photoModalLabel">Victory Day Celebration</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-8">
+                            <img src="image/Victory Day Celebration.jpg" 
+                                 class="modal-image" alt="Victory Day Celebration">
+                        </div>
+                        <div class="col-md-4">
+                            <div class="photo-details p-3 h-100">
+                                <h6>Photograph Details</h6>
+                                <ul class="list-unstyled">
+                                    <li class="mb-2"><strong>Title:</strong> Victory Day Celebration</li>
+                                    <li class="mb-2"><strong>Photographer:</strong> Rashid Talukder</li>
+                                    <li class="mb-2"><strong>Date:</strong> December 16, 1971</li>
+                                    <li class="mb-2"><strong>Location:</strong> Dhaka Race Course (Now Suhrawardy Udyan)</li>
+                                    <li class="mb-2"><strong>Category:</strong> Victory & Celebration</li>
+                                    <li class="mb-2"><strong>Source:</strong> Bangladesh Photographic Society</li>
+                                    <li class="mb-2"><strong>Dimensions:</strong> 2048 × 1365 pixels</li>
+                                    <li><strong>Copyright:</strong> Liberation War Archive</li>
+                                </ul>
+                                <div class="mt-4">
+                                    <h6>Description</h6>
+                                    <p>This iconic photograph captures the jubilant celebration at Dhaka Race Course following the surrender of Pakistani forces, marking the victory and birth of Bangladesh as an independent nation.</p>
+                                </div>
+                                <div class="mt-4">
+                                    <button class="btn btn-primary-custom w-100 mb-2">
+                                        <i class="bi bi-download me-2"></i> Download High Resolution
+                                    </button>
+                                    <button class="btn btn-secondary-custom w-100">
+                                        <i class="bi bi-share me-2"></i> Share This Photo
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 footer-section">
+                    <h3 class="mb-3">About the Archive</h3>
+                    <p>
+                        The Bangladesh Liberation War Archive is dedicated to preserving the history and memories of the Liberation War 
+                        through documents, photographs, and firsthand accounts.
+                    </p>
+                </div>
+                <div class="col-lg-4 footer-section">
+                    <h3 class="mb-3">Quick Links</h3>
+                    <ul class="list-unstyled footer-links">
+                        <li class="mb-2"><a href="index.html" class="text-white text-decoration-none">Home</a></li>
+                        <li class="mb-2"><a href="documents.html" class="text-white text-decoration-none">Historical Documents</a></li>
+                        <li class="mb-2"><a href="interviews.html" class="text-white text-decoration-none">Oral Histories</a></li>
+                        <li class="mb-2"><a href="gallery.html" class="text-white text-decoration-none">Photograph Gallery</a></li>
+                        <li class="mb-2"><a href="contact.html" class="text-white text-decoration-none">Contribute Materials</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 footer-section">
+                    <h3 class="mb-3">Contact Us</h3>
+                    <ul class="list-unstyled footer-links">
+                        <li class="mb-2"><i class="bi bi-geo-alt me-2"></i>Liberation War Museum, Dhaka</li>
+                        <li class="mb-2"><i class="bi bi-telephone me-2"></i>+880 1234 567890</li>
+                        <li class="mb-2"><i class="bi bi-envelope me-2"></i>info@liberationarchive.org</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="text-center copyright pt-4 mt-4">
+                <p>&copy; 2023 Bangladesh Liberation War Archive. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+     <script src="asset/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        // View Toggle Functionality
+        document.getElementById('gridView').addEventListener('click', function() {
+            document.getElementById('galleryGrid').classList.remove('d-none');
+            document.getElementById('galleryList').classList.add('d-none');
+            document.getElementById('gridView').classList.add('active');
+            document.getElementById('listView').classList.remove('active');
+        });
+
+        document.getElementById('listView').addEventListener('click', function() {
+            document.getElementById('galleryGrid').classList.add('d-none');
+            document.getElementById('galleryList').classList.remove('d-none');
+            document.getElementById('gridView').classList.remove('active');
+            document.getElementById('listView').classList.add('active');
+        });
+
+        // Filter functionality
+        document.getElementById('search').addEventListener('input', function() {
+            const searchTerm = this.value.toLowerCase();
+            const galleryItems = document.querySelectorAll('.gallery-item');
+            
+            galleryItems.forEach(item => {
+                const title = item.querySelector('.gallery-title').textContent.toLowerCase();
+                const date = item.querySelector('.gallery-date').textContent.toLowerCase();
+                
+                if (title.includes(searchTerm) || date.includes(searchTerm)) {
+                    item.parentElement.style.display = 'block';
+                } else {
+                    item.parentElement.style.display = 'none';
+                }
+            });
+        });
+
+        // Category filter
+        document.getElementById('category').addEventListener('change', function() {
+            const selectedCategory = this.value;
+            // In a real implementation, this would filter the photos by category
+            console.log('Filtering by category:', selectedCategory);
+        });
+
+        // Year filter
+        document.getElementById('year').addEventListener('change', function() {
+            const selectedYear = this.value;
+            // In a real implementation, this would filter the photos by year
+            console.log('Filtering by year:', selectedYear);
+        });
+
+        // Location filter
+        document.getElementById('location').addEventListener('change', function() {
+            const selectedLocation = this.value;
+            // In a real implementation, this would filter the photos by location
+            console.log('Filtering by location:', selectedLocation);
+        });
+
+        // Sort functionality
+        document.getElementById('sortBy').addEventListener('change', function() {
+            const sortValue = this.value;
+            // In a real implementation, this would sort the photos
+            console.log('Sorting by:', sortValue);
+        });
+
+        // Download button functionality
+        document.querySelectorAll('.btn-secondary-custom').forEach(button => {
+            button.addEventListener('click', function() {
+                // In a real implementation, this would download the photo
+                alert('This would download the photograph in a real implementation');
+            });
+        });
+
+        // Simple animation for stats counter
+        document.addEventListener('DOMContentLoaded', function() {
+            const statNumbers = document.querySelectorAll('.stat-number');
+            
+            statNumbers.forEach(stat => {
+                const target = parseInt(stat.textContent.replace(',', ''));
+                let current = 0;
+                const increment = target / 100;
+                const timer = setInterval(() => {
+                    current += increment;
+                    if (current >= target) {
+                        stat.textContent = target.toLocaleString();
+                        clearInterval(timer);
+                    } else {
+                        stat.textContent = Math.floor(current).toLocaleString();
+                    }
+                }, 20);
+            });
+        });
+    </script>
+</body>
+</html>

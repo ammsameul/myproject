@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Bangladesh Liberation War Archive</title>
+    <!-- Bootstrap 5 CSS -->
+     <link rel="stylesheet" href="asset/css/bootstrap.min.css">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <!-- custom css -->
+     <link rel="stylesheet" href="style.css">
+   
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="navbar navbar-expand-lg sticky-top">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <i class="bi bi-archive me-2"></i>Liberation Archive
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="documents.html">Documents</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="interviews.html">Interviews</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="gallery.html">Photographs</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container text-center">
+            <h1 class="display-4 fw-bold mb-3">Contact & Contribute</h1>
+            <p class="lead mx-auto" style="max-width: 700px;">
+                Get in touch with us, share your feedback, or contribute materials to help preserve the history of Bangladesh's Liberation War
+            </p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="py-5">
+        <div class="container">
+            <h2 class="text-center page-title">Get In Touch</h2>
+
+            <!-- Contact Methods -->
+            <section class="mb-5">
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="card contact-card text-center p-4">
+                            <div class="contact-icon">
+                                <i class="bi bi-envelope"></i>
+                            </div>
+                            <h4>Email Us</h4>
+                            <p class="mb-3">Send us your inquiries, feedback, or questions via email</p>
+                            <a href="mailto:info@liberationarchive.org" class="btn btn-primary-custom">Send Email</a>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card contact-card text-center p-4">
+                            <div class="contact-icon">
+                                <i class="bi bi-telephone"></i>
+                            </div>
+                            <h4>Call Us</h4>
+                            <p class="mb-3">Speak directly with our archive administrators during office hours</p>
+                            <a href="tel:+8801234567890" class="btn btn-primary-custom">Call Now</a>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card contact-card text-center p-4">
+                            <div class="contact-icon">
+                                <i class="bi bi-geo-alt"></i>
+                            </div>
+                            <h4>Visit Us</h4>
+                            <p class="mb-3">Visit our physical location at the Liberation War Museum in Dhaka</p>
+                            <a href="#location" class="btn btn-primary-custom">View Location</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Form and Info -->
+            <section class="mb-5">
+                <div class="row g-5">
+                    <!-- Contact Form -->
+                    <div class="col-lg-8">
+                        <div class="form-section p-4">
+                            <h3 class="mb-4">Send Us a Message</h3>
+                            
+                            <!-- Contribution Type Selection -->
+                            <div class="mb-4">
+                                <label class="form-label fw-semibold">Purpose of Contact</label>
+                                <div class="row g-3">
+                                    <div class="col-md-4">
+                                        <div class="contribution-type text-center" data-type="general">
+                                            <i class="bi bi-chat-dots fs-2 text-primary mb-2"></i>
+                                            <h6>General Inquiry</h6>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="contribution-type text-center active" data-type="contribution">
+                                            <i class="bi bi-plus-circle fs-2 text-primary mb-2"></i>
+                                            <h6>Contribute Materials</h6>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="contribution-type text-center" data-type="feedback">
+                                            <i class="bi bi-hand-thumbs-up fs-2 text-primary mb-2"></i>
+                                            <h6>Feedback</h6>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <form id="contactForm">
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label for="name" class="form-label">Full Name *</label>
+                                        <input type="text" class="form-control" id="name" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="email" class="form-label">Email Address *</label>
+                                        <input type="email" class="form-control" id="email" required>
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="subject" class="form-label">Subject *</label>
+                                        <input type="text" class="form-control" id="subject" required>
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="message" class="form-label">Message *</label>
+                                        <textarea class="form-control" id="message" rows="5" required></textarea>
+                                    </div>
+                                    
+                                    <!-- File Upload Section -->
+                                    <div class="col-12" id="fileUploadSection">
+                                        <label class="form-label">Contribute Materials (Optional)</label>
+                                        <div class="file-upload-area" id="fileUploadArea">
+                                            <div class="file-upload-icon">
+                                                <i class="bi bi-cloud-arrow-up"></i>
+                                            </div>
+                                            <h5>Upload Documents or Photographs</h5>
+                                            <p class="text-muted">Drag and drop files here or click to browse</p>
+                                            <p class="small text-muted">Supported formats: PDF, JPG, PNG, MP3, MP4 (Max 10MB each)</p>
+                                            <input type="file" id="fileInput" multiple style="display: none;">
+                                            <button type="button" class="btn btn-outline-custom mt-2" onclick="document.getElementById('fileInput').click()">
+                                                <i class="bi bi-folder2-open me-2"></i>Select Files
+                                            </button>
+                                        </div>
+                                        <div id="fileList" class="mt-3"></div>
+                                    </div>
+
+                                    <div class="col-12">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="newsletter">
+                                            <label class="form-check-label" for="newsletter">
+                                                Subscribe to our newsletter for updates about new additions to the archive
+                                            </label>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-12">
+                                        <button type="submit" class="btn btn-primary-custom btn-lg">
+                                            <i class="bi bi-send me-2"></i>Send Message
+                                        </button>
+                                    </div>
+                                </div>
+                            </form>
+
+                            <!-- Success Message -->
+                            <div class="success-message" id="successMessage">
+                                <i class="bi bi-check-circle-fill me-2"></i>
+                                <strong>Thank you for your message!</strong> We have received your submission and will get back to you shortly.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Information -->
+                    <div class="col-lg-4">
+                        <div class="form-section p-4 h-100">
+                            <h3 class="mb-4">Contact Information</h3>
+                            
+                            <div class="contact-info-item">
+                                <div class="contact-info-icon">
+                                    <i class="bi bi-geo-alt"></i>
+                                </div>
+                                <div>
+                                    <h5>Address</h5>
+                                    <p>Liberation War Museum<br>5 Segun Bagicha, Dhaka 1000<br>Bangladesh</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-info-item">
+                                <div class="contact-info-icon">
+                                    <i class="bi bi-telephone"></i>
+                                </div>
+                                <div>
+                                    <h5>Phone</h5>
+                                    <p>+880 1234 567890<br>+880 1234 567891</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-info-item">
+                                <div class="contact-info-icon">
+                                    <i class="bi bi-envelope"></i>
+                                </div>
+                                <div>
+                                    <h5>Email</h5>
+                                    <p>info@liberationarchive.org<br>contributions@liberationarchive.org</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-info-item">
+                                <div class="contact-info-icon">
+                                    <i class="bi bi-clock"></i>
+                                </div>
+                                <div>
+                                    <h5>Office Hours</h5>
+                                    <p>Sunday - Thursday: 9:00 AM - 5:00 PM<br>Friday: 9:00 AM - 12:00 PM<br>Saturday: Closed</p>
+                                </div>
+                            </div>
+
+                            <hr class="my-4">
+
+                            <h5 class="mb-3">Follow Us</h5>
+                            <div class="d-flex gap-3">
+                                <a href="#" class="btn btn-outline-secondary">
+                                    <i class="bi bi-facebook"></i>
+                                </a>
+                                <a href="#" class="btn btn-outline-secondary">
+                                    <i class="bi bi-twitter"></i>
+                                </a>
+                                <a href="#" class="btn btn-outline-secondary">
+                                    <i class="bi bi-youtube"></i>
+                                </a>
+                                <a href="#" class="btn btn-outline-secondary">
+                                    <i class="bi bi-instagram"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FAQ Section -->
+            <section class="mb-5">
+                <div class="form-section p-4">
+                    <h3 class="mb-4">Frequently Asked Questions</h3>
+                    <div class="accordion" id="faqAccordion">
+                        <!-- FAQ 1 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                    What types of materials can I contribute to the archive?
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    We accept a wide range of materials including photographs, documents, letters, diaries, audio recordings, videos, 
+                                    and personal testimonies related to the Liberation War. All materials should be from the period 1970-1972 or directly 
+                                    related to the events of the war.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- FAQ 2 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                    How will my contributed materials be used?
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Your materials will be preserved in our digital archive and made accessible to researchers, students, and the public. 
+                                    We respect copyright and privacy - you can specify any restrictions on use when you submit materials. We may also use 
+                                    selected items in exhibitions, publications, or educational materials with proper attribution.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- FAQ 3 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                    Can I visit the archive in person?
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Yes, our research room is open to the public during office hours. We recommend contacting us in advance to schedule 
+                                    your visit, especially if you wish to view specific materials or need research assistance. Our staff will be happy 
+                                    to help you navigate the collection.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- FAQ 4 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                                    How long does it take to get a response to my inquiry?
+                                </button>
+                            </h2>
+                            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    We strive to respond to all inquiries within 2-3 business days. For complex research requests or questions about 
+                                    material contributions, it may take slightly longer. During busy periods, response times may be extended, but we 
+                                    appreciate your patience and will respond to every message we receive.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Location Map -->
+            <section id="location">
+                <div class="form-section p-4">
+                    <h3 class="mb-4">Our Location</h3>
+                    <div class="map-container">
+                        <div class="ratio ratio-16x9">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3651.862337106864!2d90.4061895759949!3d23.7508430886738!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755b9cc7a6c5a5d%3A0x6e31d2c6e92c5b4a!2sLiberation%20War%20Museum!5e0!3m2!1sen!2sbd!4v1690000000000!5m2!1sen!2sbd" 
+                                    style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 footer-section">
+                    <h3 class="mb-3">About the Archive</h3>
+                    <p>
+                        The Bangladesh Liberation War Archive is dedicated to preserving the history and memories of the Liberation War 
+                        through documents, photographs, and firsthand accounts.
+                    </p>
+                </div>
+                <div class="col-lg-4 footer-section">
+                    <h3 class="mb-3">Quick Links</h3>
+                    <ul class="list-unstyled footer-links">
+                        <li class="mb-2"><a href="index.html" class="text-white text-decoration-none">Home</a></li>
+                        <li class="mb-2"><a href="documents.html" class="text-white text-decoration-none">Historical Documents</a></li>
+                        <li class="mb-2"><a href="interviews.html" class="text-white text-decoration-none">Oral Histories</a></li>
+                        <li class="mb-2"><a href="gallery.html" class="text-white text-decoration-none">Photograph Gallery</a></li>
+                        <li class="mb-2"><a href="contact.html" class="text-white text-decoration-none">Contribute Materials</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 footer-section">
+                    <h3 class="mb-3">Contact Us</h3>
+                    <ul class="list-unstyled footer-links">
+                        <li class="mb-2"><i class="bi bi-geo-alt me-2"></i>Liberation War Museum, Dhaka</li>
+                        <li class="mb-2"><i class="bi bi-telephone me-2"></i>+880 1234 567890</li>
+                        <li class="mb-2"><i class="bi bi-envelope me-2"></i>info@liberationarchive.org</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="text-center copyright pt-4 mt-4">
+                <p>&copy; 2023 Bangladesh Liberation War Archive. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="asset/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        // Contribution Type Selection
+        document.querySelectorAll('.contribution-type').forEach(type => {
+            type.addEventListener('click', function() {
+                // Remove active class from all types
+                document.querySelectorAll('.contribution-type').forEach(t => {
+                    t.classList.remove('active');
+                });
+                
+                // Add active class to clicked type
+                this.classList.add('active');
+                
+                // Show/hide file upload section based on selection
+                const contributionType = this.getAttribute('data-type');
+                const fileUploadSection = document.getElementById('fileUploadSection');
+                
+                if (contributionType === 'contribution') {
+                    fileUploadSection.style.display = 'block';
+                } else {
+                    fileUploadSection.style.display = 'none';
+                }
+            });
+        });
+
+        // File Upload Handling
+        const fileInput = document.getElementById('fileInput');
+        const fileList = document.getElementById('fileList');
+        const fileUploadArea = document.getElementById('fileUploadArea');
+
+        fileInput.addEventListener('change', function() {
+            fileList.innerHTML = '';
+            
+            if (this.files.length > 0) {
+                fileUploadArea.innerHTML = `
+                    <div class="file-upload-icon text-success">
+                        <i class="bi bi-check-circle"></i>
+                    </div>
+                    <h5>${this.files.length} file(s) selected</h5>
+                    <p class="text-muted">Click to change files</p>
+                `;
+                
+                Array.from(this.files).forEach((file, index) => {
+                    const fileItem = document.createElement('div');
+                    fileItem.className = 'd-flex justify-content-between align-items-center border rounded p-2 mb-2';
+                    fileItem.innerHTML = `
+                        <div>
+                            <i class="bi bi-file-earmark me-2"></i>
+                            <span>${file.name}</span>
+                            <small class="text-muted">(${(file.size / 1024 / 1024).toFixed(2)} MB)</small>
+                        </div>
+                        <button type="button" class="btn btn-sm btn-outline-danger" onclick="removeFile(${index})">
+                            <i class="bi bi-x"></i>
+                        </button>
+                    `;
+                    fileList.appendChild(fileItem);
+                });
+            } else {
+                fileUploadArea.innerHTML = `
+                    <div class="file-upload-icon">
+                        <i class="bi bi-cloud-arrow-up"></i>
+                    </div>
+                    <h5>Upload Documents or Photographs</h5>
+                    <p class="text-muted">Drag and drop files here or click to browse</p>
+                    <p class="small text-muted">Supported formats: PDF, JPG, PNG, MP3, MP4 (Max 10MB each)</p>
+                    <button type="button" class="btn btn-outline-custom mt-2" onclick="document.getElementById('fileInput').click()">
+                        <i class="bi bi-folder2-open me-2"></i>Select Files
+                    </button>
+                `;
+            }
+        });
+
+        // Drag and drop functionality
+        fileUploadArea.addEventListener('dragover', function(e) {
+            e.preventDefault();
+            this.style.borderColor = 'var(--primary)';
+            this.style.backgroundColor = 'rgba(0, 106, 78, 0.1)';
+        });
+
+        fileUploadArea.addEventListener('dragleave', function(e) {
+            e.preventDefault();
+            this.style.borderColor = 'var(--light-gray)';
+            this.style.backgroundColor = '';
+        });
+
+        fileUploadArea.addEventListener('drop', function(e) {
+            e.preventDefault();
+            this.style.borderColor = 'var(--light-gray)';
+            this.style.backgroundColor = '';
+            
+            const files = e.dataTransfer.files;
+            fileInput.files = files;
+            fileInput.dispatchEvent(new Event('change'));
+        });
+
+        // Remove file function
+        function removeFile(index) {
+            const dt = new DataTransfer();
+            const files = fileInput.files;
+            
+            for (let i = 0; i < files.length; i++) {
+                if (i !== index) {
+                    dt.items.add(files[i]);
+                }
+            }
+            
+            fileInput.files = dt.files;
+            fileInput.dispatchEvent(new Event('change'));
+        }
+
+        // Form Submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Simple form validation
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const subject = document.getElementById('subject').value;
+            const message = document.getElementById('message').value;
+            
+            if (!name || !email || !subject || !message) {
+                alert('Please fill in all required fields.');
+                return;
+            }
+            
+            // Show success message
+            document.getElementById('successMessage').style.display = 'block';
+            
+            // Reset form
+            this.reset();
+            fileList.innerHTML = '';
+            fileUploadArea.innerHTML = `
+                <div class="file-upload-icon">
+                    <i class="bi bi-cloud-arrow-up"></i>
+                </div>
+                <h5>Upload Documents or Photographs</h5>
+                <p class="text-muted">Drag and drop files here or click to browse</p>
+                <p class="small text-muted">Supported formats: PDF, JPG, PNG, MP3, MP4 (Max 10MB each)</p>
+                <button type="button" class="btn btn-outline-custom mt-2" onclick="document.getElementById('fileInput').click()">
+                    <i class="bi bi-folder2-open me-2"></i>Select Files
+                </button>
+            `;
+            
+            // Scroll to success message
+            document.getElementById('successMessage').scrollIntoView({ behavior: 'smooth' });
+            
+            // In a real implementation, you would send the form data to a server here
+            console.log('Form submitted with data:', { name, email, subject, message });
+        });
+    </script>
+</body>
+</html>
